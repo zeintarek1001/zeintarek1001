@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+html, body {
+    height: 100vh;
+    margin: 0px;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+
+header {
+    padding: 15px;
+    background-color: rgb(170, 170, 55);
+}
+
+main {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    overflow-y: scroll;
+}
+
+footer {
+    background-color: rgb(185, 153, 153);
+}
